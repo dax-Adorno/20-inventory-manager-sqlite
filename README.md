@@ -1,4 +1,4 @@
-# Day 20 - Inventory Manager SQLite
+# 20 - Inventory Manager SQLite
 
 Python CLI application to manage products in a local inventory using SQLite for persistent storage.
 
