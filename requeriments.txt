@@ -1,0 +1,5 @@
+
+`requirements.txt`
+
+```txt
+# No senecesitan requirements externos python ya lo tiene atr :-)
